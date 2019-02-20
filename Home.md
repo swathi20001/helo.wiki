@@ -68,23 +68,23 @@
 |           |Data|      yes          |  yes         |      yes     |
 |           |Spatial|             |           |           |
 * 
-|           |        | Subsystem 1|subsystem 3|Subsystem 4|
+|           |        | User interface|Air blowing unit|Air direction|
 |-----------|--------|------------|-----------|-----------|
-|subsystem 2|Material|            |           |           |
+|Node control|Material|      No      |      No     |     No      |
+|           |Energy|     no         |           |           |
+|           |Data|                |           |           |
+|           |Spatial|             |           |           |
+
+|           |        | User interface|Node control|Air direction|
+|-----------|--------|------------|-----------|-----------|
+|Air blowing unit|Material|            |           |           |
 |           |Energy|              |           |           |
 |           |Data|                |           |           |
 |           |Spatial|             |           |           |
 
-|           |        | Subsystem 1|subsystem 2|Subsystem 4|
+|           |        | User interface|Air blowing unit|Air blowing unit|
 |-----------|--------|------------|-----------|-----------|
-|subsystem 3|Material|            |           |           |
-|           |Energy|              |           |           |
-|           |Data|                |           |           |
-|           |Spatial|             |           |           |
-
-|           |        | Subsystem 1|subsystem 2|Subsystem 3|
-|-----------|--------|------------|-----------|-----------|
-|subsystem 4|Material|            |           |           |
+|Air direction|Material|            |           |           |
 |           |Energy|              |           |           |
 |           |Data|                |           |           |
 |           |Spatial|             |           |           |
