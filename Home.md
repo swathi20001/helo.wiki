@@ -63,9 +63,9 @@
 
 |           |        | Node control|Air blowing unit| Air direction|
 |-----------|--------|------------|-----------|-----------|
-|User interface|Material|            |           |           |
-|           |Energy|              |           |           |
-|           |Data|                |           |           |
+|User interface|Material|    no        |      no     |   no        |
+|           |Energy|      yes        | yes          |     yes      |
+|           |Data|      yes          |  yes         |      yes     |
 |           |Spatial|             |           |           |
 * 
 |           |        | Subsystem 1|subsystem 3|Subsystem 4|
