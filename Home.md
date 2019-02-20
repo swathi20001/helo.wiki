@@ -47,9 +47,7 @@
 | |Use of standard parts|-5|| 
 | |Cost|-16|Will be very expensive as we are using 6 air valves and air piston.|
 
-Air blowingunit
-node control unit
-air direction c
+
 
 
 ## Component Hierarchy 
