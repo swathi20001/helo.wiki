@@ -67,16 +67,14 @@
 |           |Energy|      yes        | yes          |     yes      |
 |           |Data|      yes          |  yes         |      yes     |
 |           |Spatial|             |           |           |
-* 
-->As the user gives the input about the music to be played it sends data to the and energy to the actuators how to work at the movement.
+* As the user gives the input about the music to be played it sends data to the and energy to the actuators how to work at the movement.
 |           |        | User interface|Air blowing unit|Air direction|
 |-----------|--------|------------|-----------|-----------|
 |Node control|Material|      No      |      No     |     No      |
 |           |Energy|     no         |     No      |       no    |
 |           |Data|          NO      |         NO  |    No       |
 |           |Spatial|             |           |           |
-*
--> The Node controller is totally sequestered from all other 3 subsystems thereby there's no transfer of Data, materiaal or energy.
+* The Node controller is totally sequestered from all other 3 subsystems thereby there's no transfer of Data, materiaal or energy
 
 |           |        | User interface|Node control|Air direction|
 |-----------|--------|------------|-----------|-----------|
@@ -84,8 +82,7 @@
 |           |Energy|     NO         |     NO      |     NO      |
 |           |Data|       NO         |     NO      |    NO       |
 |           |Spatial|             |           |           |
-*
-->Even this part of the machine is secluded from the other sub-systems therefore no transfer of Data,material or Energy
+*Even this part of the machine is secluded from the other sub-systems therefore no transfer of Data,material or Energy
 
 |           |        | User interface|Air blowing unit|Air blowing unit|
 |-----------|--------|------------|-----------|-----------|
@@ -93,8 +90,7 @@
 |           |Energy|    NO          |   NO        |      NO     |
 |           |Data|     NO           |    NO       |        NO   |
 |           |Spatial|             |           |           |
-*
-->Even this part is totally isolated from the rest Sub-systems.
+*Even this part is totally isolated from the rest Sub-systems.
  
  
  
